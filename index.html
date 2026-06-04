@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Calculator</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="display">
+            <input id="showing" type="text" readonly>
+        </div>
+        <div id="buttons">
+            <button onclick="clear_display()"  id="red_color">C</button>
+            <button onclick="show('%')"  class="green_color">%</button>
+            <button onclick="show('/')"  class="green_color">/</button>
+            <button onclick="show('*')"  class="green_color">*</button>
+            <button onclick="show('7')" >7</button>
+            <button onclick="show('8')" >8</button>
+            <button onclick="show('9')" >9</button>
+            <button onclick="show('-')"  class="green_color">-</button>
+            <button onclick="show('4')" >4</button>
+            <button onclick="show('5')" >5</button>
+            <button onclick="show('6')" >6</button>
+            <button onclick="show('+')"  class="green_color">+</button>
+            <button onclick="show('1')" >1</button>
+            <button onclick="show('2')" >2</button>
+            <button onclick="show('3')" >3</button>
+            <button onclick="calculate()"  class="green_color">=</button>
+            <button onclick="show('0')" >0</button>
+            <button onclick="show('.')" >.</button>
+            <!-- <button onclick="show('(')" > ( </button>
+            <button onclick="show(')')" > ) </button> -->
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
