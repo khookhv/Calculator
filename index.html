@@ -1,36 +1,47 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>Calculator</title>
-        <meta charset="UTF-8">
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <div id="display">
-            <input id="showing" type="text" readonly>
-        </div>
-        <div id="buttons">
-            <button onclick="clear_display()"  id="red_color">C</button>
-            <button onclick="show('%')"  class="green_color">%</button>
-            <button onclick="show('/')"  class="green_color">/</button>
-            <button onclick="show('*')"  class="green_color">*</button>
-            <button onclick="show('7')" >7</button>
-            <button onclick="show('8')" >8</button>
-            <button onclick="show('9')" >9</button>
-            <button onclick="show('-')"  class="green_color">-</button>
-            <button onclick="show('4')" >4</button>
-            <button onclick="show('5')" >5</button>
-            <button onclick="show('6')" >6</button>
-            <button onclick="show('+')"  class="green_color">+</button>
-            <button onclick="show('1')" >1</button>
-            <button onclick="show('2')" >2</button>
-            <button onclick="show('3')" >3</button>
-            <button onclick="calculate()"  class="green_color">=</button>
-            <button onclick="show('0')" >0</button>
-            <button onclick="show('.')" >.</button>
-            <!-- <button onclick="show('(')" > ( </button>
-            <button onclick="show(')')" > ) </button> -->
-        </div>
-        <script src="index.js"></script>
-    </body>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calc" aria-label="Calculator">
+    <div class="screen" aria-live="polite">
+      <div class="hint" id="hint"></div>
+      <div class="value" id="value">0</div>
+    </div>
+
+    <div class="keys">
+      <button class="clear" data-key="C" aria-label="Clear">C</button>
+      <button class="op" data-key="%" aria-label="Percent">%</button>
+      <button class="op" data-key="/" aria-label="Divide">&divide;</button>
+      <button class="op" data-key="*" aria-label="Multiply">&times;</button>
+
+      <button data-key="7">7</button>
+      <button data-key="8">8</button>
+      <button data-key="9">9</button>
+      <button class="op" data-key="-" aria-label="Subtract">&minus;</button>
+
+      <button data-key="4">4</button>
+      <button data-key="5">5</button>
+      <button data-key="6">6</button>
+      <button class="op" data-key="+" aria-label="Add">+</button>
+
+      <button data-key="1">1</button>
+      <button data-key="2">2</button>
+      <button data-key="3">3</button>
+      <button class="eq" data-key="=" aria-label="Equals">=</button>
+
+      <button class="zero" data-key="0">0</button>
+      <button data-key="." aria-label="Decimal point">.</button>
+    </div>
+  </main>
+
+<script src="script.js"></script>
+</body>
 </html>
